@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alberto Andeliero, Software Engineer</title>
+  <meta name="description"
+    content="Alberto Andeliero, software engineer a Rotterdam. Sistemi backend e cloud per dispositivi connessi: piattaforme dati event driven, API pubbliche, AWS e Kubernetes.">
+  <meta name="author" content="Alberto Andeliero">
+  <link rel="canonical" href="https://andeliero.github.io/it/">
+  <link rel="alternate" hreflang="en" href="https://andeliero.github.io/">
+  <link rel="alternate" hreflang="it" href="https://andeliero.github.io/it/">
+  <link rel="alternate" hreflang="x-default" href="https://andeliero.github.io/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Alberto Andeliero, Software Engineer">
+  <meta property="og:description"
+    content="Sistemi backend e cloud per dispositivi connessi: piattaforme dati event driven, API pubbliche, AWS e Kubernetes.">
+  <meta property="og:url" content="https://andeliero.github.io/it/">
+  <meta property="og:image" content="https://andeliero.github.io/photo.jpg">
+  <meta property="profile:first_name" content="Alberto">
+  <meta property="profile:last_name" content="Andeliero">
+  <meta name="twitter:card" content="summary">
+
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230f6b4f'/><text x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23fff' text-anchor='middle'>A</text></svg>">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <article class="cv" id="main">
+
+    <header class="masthead">
+      <picture>
+        <source srcset="../photo.avif" type="image/avif">
+        <source srcset="../photo.webp" type="image/webp">
+        <img class="portrait" src="../photo.jpg" alt="" width="400" height="400" decoding="async">
+      </picture>
+      <div class="identity">
+        <h1>Alberto Andeliero</h1>
+        <p class="role">Software Engineer</p>
+        <p class="pitch">
+          Sviluppo sistemi backend per dispositivi connessi su larga scala: l'acquisizione event driven dei dati
+          provenienti dai dispositivi sul campo, le API pubbliche che li espongono e l'infrastruttura AWS e
+          Kubernetes su cui girano. Sono abituato a seguire un servizio dai requisiti di prodotto fino alla
+          produzione e alla reperibilità.
+        </p>
+        <ul class="contacts">
+          <li><a href="mailto:andeliero92@gmail.com">andeliero92@gmail.com</a></li>
+          <li><a href="https://linkedin.com/in/alberto-andeliero" rel="me">linkedin.com/in/alberto-andeliero</a></li>
+          <li><a href="https://github.com/andeliero" rel="me">github.com/andeliero</a></li>
+          <li>Rotterdam, Paesi Bassi <span class="muted">(disponibile al trasferimento in Italia)</span></li>
+          <li class="print-hide"><a href="../cv-it.pdf" download>Scarica PDF</a></li>
+          <li class="print-hide"><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="experience">
+      <h2 id="experience">Esperienza</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Software Engineer</h3>
+          <p class="org">Lunatech, Paesi Bassi</p>
+          <p class="when"><time datetime="2021">2021</time> &ndash; oggi</p>
+        </div>
+        <p class="summary">
+          Piattaforma dati per i veicoli connessi di Audi: telemetria e dati provenienti dalle auto su strada,
+          elaborati da microservizi reattivi non bloccanti su AWS ed esposti a team interni e consumatori terzi
+          tramite API pubbliche. Mantengo inoltre la libreria condivisa su cui sono costruiti i servizi del team.
+        </p>
+        <ul class="achievements">
+          <li>Ho sviluppato i servizi event driven di acquisizione ed elaborazione su Kafka, con schemi Cassandra
+            progettati per throughput in scrittura e integrità dei dati.</li>
+          <li>Ho progettato e rilasciato un livello di API management con piani sandbox e commerciali, calcolo dei
+            costi per i piani business, OAuth2 e JWT tramite ForgeRock e documentazione OpenAPI generata dai
+            sorgenti Scala.</li>
+          <li>Ho sviluppato un motore di gestione del consenso GDPR che stabilisce per quali scopi possono essere
+            usati i dati di ciascun conducente, applicato a tutti i consumatori a valle della piattaforma.</li>
+          <li>Ho gestito la piattaforma su AWS e Kubernetes: Helm e Kustomize per la configurazione dei cluster,
+            Terraform e OpenTofu per l'infrastruttura e pipeline CI/CD per build, test e deploy.</li>
+          <li>Ho strumentato la piattaforma da un capo all'altro con tracing Jaeger, metriche Prometheus e Grafana
+            e log su Kibana, così da isolare rapidamente un servizio guasto durante un incidente.</li>
+        </ul>
+        <p class="stack">Stack: Scala, Java, Rust, Kafka, Cassandra, PostgreSQL, Akka e Pekko, AWS, Kubernetes,
+          Docker, Helm, Kustomize, Terraform, OpenTofu, Prometheus, Grafana, Jaeger.</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Sviluppatore Java, Consulente</h3>
+          <p class="org">H&#8209;Farm S.p.A., Italia</p>
+          <p class="when"><time datetime="2017">2017</time> &ndash; <time datetime="2021">2021</time></p>
+        </div>
+        <p class="summary">
+          Consulente inserito nell'unità di R&amp;S di un cliente fintech multinazionale, su una linea di prodotto
+          distribuita a clienti bancari, oltre a un secondo incarico per una piccola azienda cliente.
+        </p>
+        <ul class="achievements">
+          <li>Ho tradotto i requisiti di prodotto in casi d'uso e software funzionante per i moduli di catalogo dei
+            prodotti finanziari e di portafoglio delle posizioni finanziarie, in una codebase OSGi in cui la
+            retrocompatibilità tra le versioni rilasciate era un vincolo imprescindibile.</li>
+          <li>Ho lavorato con RabbitMQ per la messaggistica asincrona tra servizi.</li>
+          <li>Ho sviluppato e mantenuto un portale di gestione delle licenze per un'azienda cliente, dalla base
+            Spring Framework fino al front end React e alle migrazioni dello schema sottostante.</li>
+        </ul>
+        <p class="stack">Stack: Java, OSGi, bnd, RabbitMQ, WebSphere, Tomcat, EclipseLink, Hibernate, Spring,
+          Liquibase, PostgreSQL, Oracle Database, Jenkins, TypeScript, React.</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Sviluppatore Backend</h3>
+          <p class="org">Nextep S.r.l., Italia</p>
+          <p class="when"><time datetime="2016">2016</time> &ndash; <time datetime="2017">2017</time></p>
+        </div>
+        <p class="summary">
+          Primo ruolo professionale, in un piccolo team dedicato allo sviluppo e alla manutenzione di servizi backend.
+        </p>
+        <ul class="achievements">
+          <li>Ho sviluppato e mantenuto applicazioni backend in Scala e Java su Play Framework e Spring, con
+            MongoDB come database.</li>
+        </ul>
+        <p class="stack">Stack: Scala, Play Framework, Java, Spring, MongoDB.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills">
+      <h2 id="skills">Competenze</h2>
+      <dl class="skills">
+        <div>
+          <dt>Linguaggi</dt>
+          <dd>Java, Scala, TypeScript, SQL, Rust</dd>
+        </div>
+        <div>
+          <dt>Backend e API</dt>
+          <dd>REST e OpenAPI, Akka e Pekko, Spring, Play Framework, JPA e Hibernate, OAuth2 e JWT</dd>
+        </div>
+        <div>
+          <dt>Messaggistica</dt>
+          <dd>Kafka, RabbitMQ</dd>
+        </div>
+        <div>
+          <dt>Dati</dt>
+          <dd>PostgreSQL, Oracle Database, Cassandra, MongoDB, Liquibase</dd>
+        </div>
+        <div>
+          <dt>Cloud e piattaforma</dt>
+          <dd>AWS, Docker, Kubernetes, Helm, Kustomize, Terraform, OpenTofu, GitHub Actions</dd>
+        </div>
+        <div>
+          <dt>Osservabilità</dt>
+          <dd>Prometheus, Grafana, Jaeger, Kibana</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section" aria-labelledby="education">
+      <h2 id="education">Formazione</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Laurea triennale in Informatica</h3>
+          <p class="org">Università degli Studi di Padova</p>
+          <p class="when"><time datetime="2011-10">2011</time> &ndash; <time datetime="2016-04">2016</time></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="languages">
+      <h2 id="languages">Lingue</h2>
+      <ul class="inline-list">
+        <li>Italiano <span class="muted">(madrelingua)</span></li>
+        <li>Inglese <span class="muted">(professionale)</span></li>
+      </ul>
+    </section>
+
+  </article>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://andeliero.github.io/it/",
+    "inLanguage": "it",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Alberto Andeliero",
+      "givenName": "Alberto",
+      "familyName": "Andeliero",
+      "jobTitle": "Software Engineer",
+      "email": "mailto:andeliero92@gmail.com",
+      "image": "https://andeliero.github.io/photo.jpg",
+      "url": "https://andeliero.github.io/it/",
+      "sameAs": [
+        "https://linkedin.com/in/alberto-andeliero",
+        "https://github.com/andeliero"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rotterdam",
+        "addressCountry": "NL"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Università degli Studi di Padova",
+        "sameAs": "https://www.unipd.it/"
+      },
+      "knowsLanguage": [
+        { "@type": "Language", "name": "Italiano" },
+        { "@type": "Language", "name": "Inglese" }
+      ],
+      "knowsAbout": ["Sviluppo backend", "Sistemi distribuiti", "Architetture event driven",
+        "Kafka", "AWS", "Kubernetes", "API REST", "Scala", "Java", "Cassandra"]
+    }
+  }
+  </script>
+</body>
+
+</html>

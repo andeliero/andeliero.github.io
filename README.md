@@ -10,15 +10,17 @@ readers all render from the same `index.html`.
 | File | Purpose |
 | --- | --- |
 | `index.html` | All content, plus the schema.org JSON-LD block that ATS and crawlers read |
+| `it/index.html` | Italian translation of `index.html`, served at `/it/` |
 | `style.css` | Design tokens, layout, dark mode, and the A4 print sheet |
 | `photo.avif` / `photo.webp` / `photo.jpg` | Portrait, served best format first |
-| `scripts/build-pdf.mjs` | Renders `index.html` to `cv.pdf` through the print stylesheet |
-| `.github/workflows/cv-pdf.yml` | Rebuilds and commits `cv.pdf` on every push that touches the CV |
+| `scripts/build-pdf.mjs` | Renders `index.html` to `cv.pdf` and `it/index.html` to `cv-it.pdf` through the print stylesheet |
+| `.github/workflows/cv-pdf.yml` | Rebuilds and commits both PDFs on every push that touches the CV |
 
 ## Updating
 
-Edit `index.html`. That is the whole workflow. Pushing to `master` publishes the
-page and regenerates `cv.pdf` automatically.
+Edit `index.html`, and make the same change in `it/index.html` so the two
+languages stay in sync. Pushing to `master` publishes the pages and regenerates
+`cv.pdf` and `cv-it.pdf` automatically.
 
 Anything still highlighted in yellow is marked `class="todo"` and needs real
 content. Those placeholders stay visible in print on purpose, so a half finished

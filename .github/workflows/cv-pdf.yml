@@ -5,6 +5,7 @@ on:
     branches: [master]
     paths:
       - 'index.html'
+      - 'it/**'
       - 'style.css'
       - 'photo.*'
       - 'scripts/build-pdf.mjs'
@@ -31,17 +32,17 @@ jobs:
       - name: Install headless Chrome
         run: npm install --no-save puppeteer
 
-      - name: Render cv.pdf
+      - name: Render cv.pdf and cv-it.pdf
         run: node scripts/build-pdf.mjs
 
-      - name: Commit the refreshed PDF
+      - name: Commit the refreshed PDFs
         run: |
-          if [ -z "$(git status --porcelain cv.pdf)" ]; then
-            echo "cv.pdf unchanged, nothing to commit"
+          if [ -z "$(git status --porcelain cv.pdf cv-it.pdf)" ]; then
+            echo "PDFs unchanged, nothing to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cv.pdf
-          git commit -m "Rebuild cv.pdf [skip ci]"
+          git add cv.pdf cv-it.pdf
+          git commit -m "Rebuild CV PDFs [skip ci]"
           git push

@@ -1,26 +1,32 @@
-// Renders index.html to cv.pdf using the print stylesheet.
-// The page is the single source of truth: there is no separate PDF layout.
+// Renders each language's page to its PDF using the print stylesheet.
+// The pages are the single source of truth: there is no separate PDF layout.
 import { writeFile } from 'node:fs/promises';
 import puppeteer from 'puppeteer';
 
-const page_url = new URL('../index.html', import.meta.url).href;
-const output = new URL('../cv.pdf', import.meta.url);
+const targets = [
+  ['../index.html', '../cv.pdf'],
+  ['../it/index.html', '../cv-it.pdf'],
+];
 
 const browser = await puppeteer.launch({ args: ['--no-sandbox', '--disable-dev-shm-usage'] });
 
 try {
-  const page = await browser.newPage();
-  await page.goto(page_url, { waitUntil: 'networkidle0' });
-  await page.emulateMediaType('print');
+  for (const [source, target] of targets) {
+    const page = await browser.newPage();
+    await page.goto(new URL(source, import.meta.url).href, { waitUntil: 'networkidle0' });
+    await page.emulateMediaType('print');
 
-  const pdf = await page.pdf({
-    format: 'A4',
-    printBackground: true,
-    preferCSSPageSize: true,
-  });
+    const pdf = await page.pdf({
+      format: 'A4',
+      printBackground: true,
+      preferCSSPageSize: true,
+    });
 
-  await writeFile(output, pdf);
-  console.log(`Wrote cv.pdf (${(pdf.length / 1024).toFixed(1)} kB)`);
+    const output = new URL(target, import.meta.url);
+    await writeFile(output, pdf);
+    console.log(`Wrote ${output.pathname.split('/').pop()} (${(pdf.length / 1024).toFixed(1)} kB)`);
+    await page.close();
+  }
 } finally {
   await browser.close();
 }
